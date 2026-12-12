@@ -1,0 +1,57 @@
+h1 {
+    font-size: 28px;
+    text-shadow:1px 1px grey,2px 2px grey,3px 3px grey;
+}
+h1 span {
+    color:blue;
+}
+
+h3 {
+    font-size: 36px;
+    text-shadow: 0 0 1px red,0 0 1px red,0 0 1px red;
+    color: white;
+}
+
+p.b {
+    font-size: 36px;
+
+}
+p.b input{
+    font-size: inherit;
+    text-transform: uppercase;
+}
+
+h2 {
+    font-family:comic sans MS, simsun; 中英文字体区分
+
+}
+
+p.a {
+    text-align: right;
+}
+p.a b {
+    color: magenta;
+    text-decoration: underline red;
+
+}
+p.a > span {
+    text-decoration: underline line-through ;
+
+}
+
+p.d {
+    text-indent: 2em;
+    font-size: 12px;
+    letter-spacing: 3px; 字母间距
+    word-spacing: 5px; 单词间距
+
+}
+
+p.c span{
+    font-size: 150%;
+    
+}
+
+div.f {
+    white-space: pre;
+}

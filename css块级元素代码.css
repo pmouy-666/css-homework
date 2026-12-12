@@ -1,0 +1,46 @@
+* {
+  box-shadow:0 0 2px inset red;
+  background-color:rgba(0,0,0,0.05)
+}
+.a {
+  width:600px;
+  background:white;
+  border:2px solid blue;
+  margin-left:auto;
+}
+.b {
+  background:white;
+  border:2px solid pink;
+  margin-left:20px;
+  margin-right:20px;
+}
+
+.c {
+  background-color:white;
+  border:5px solid green;
+}
+
+.d {
+  background-color:white;
+  width:60%;
+  margin:auto;
+  border:5px dashed purple;
+}
+
+.e {
+  width:300px;
+  background-color:white;
+  margin:auto;
+  border:5px solid;
+  border-radius:9px;
+  
+}
+
+.y {
+  width:200px;
+  background-color:white;
+  padding-left:calc(50% - 150px);
+  padding-right:calc(50% - 150px);
+  border:5px dotted pink;
+  margin:auto;
+}

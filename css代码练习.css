@@ -1,0 +1,64 @@
+body > :first-child {
+    color: red;
+}
+p.a[tabindex = "1"]:focus {
+    color: green;
+}
+p.a:hover {
+    color:red;
+}
+p.a[tabindex = "1"]:active {
+    color: blue;
+}
+p.a.c > span {
+    color: yellow;
+
+}
+p.a.c > span > span {
+    color: pink;
+}
+a:visited {
+    color: purple;
+}
+a:link {
+    color: orange;
+}
+a[href^="mailto:"i] { i不区分大小写 ^以xx开头
+    color: brown;
+}
+a[href ^= "tel:"i] {
+    color: gray;
+}
+a[href$=".com"i] { i不区分大小写 $以xx结尾
+    color: black;
+}
+如果要对a标签书写五种交互状态，则选择器的顺序为：
+l(link) v(visited) f（focus） h (hover) a (active)
+
+div.a li:nth-child(2),div.a li:nth-child(3) {
+    color: red;
+}
+
+div.b li:nth-child(-n+25) {    0~25个li元素
+    color: green;        
+}
+div.b li:nth-child(n+25):nth-child(-n+65) {    求交集25~65个li元素
+    color: blue;        
+}
+
+方法一
+div.prime {
+    color: red;
+}
+div.prime li:nth-child(2n +4),
+div.prime li:nth-child(3n + 6),
+div.prime li:nth-child(5n + 10),
+div.prime li:nth-child(7n + 14) { 选中非素数    
+    color: black;        
+} 
+
+方法二
+div.prime li:not(:nth-child(2n + 4)):not(:nth-child(3n + 6)):not(:nth-child(5n + 10)):not(:nth-child(7n + 14)) { 选中素数    
+    color: black;      
+    font-size: 50%;  
+} 
